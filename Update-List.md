@@ -1,0 +1,32 @@
+# Srs Bot Update Changelog 🎉 
+![](https://i0.wp.com/cdn-prod.medicalnewstoday.com/content/images/articles/321/321674/man-asleep-at-desk-in-front-of-laptop-and-coffee-cup.jpg?w=1155&h=1541)
+***
+
+# Interweb Connectivity Integration? 📶 
+## v.0.4.0 (2/27/20)
+* Justin stops becoming a brainlet and actually googles how to upload github code!?
+* Srs bot on github - and this wiki page looks new
+* Egg Pudding successfully fumbles with HTML
+* Enrolled Srs in the National Committee of Light - All light mode users around the world cheers as they sleep soundly, knowing Srs will make a mockery out of heathens 😄 
+***
+
+# Code Update 💻 
+## v.0.3.0 (Some time in the Modern Era)
+* Added Srs bot to testing platforms
+* Added some lines of code to Srs bot
+* Added the yeet blocks and stuff, and Srs instant responses
+* Fixed a bug where people slide into Srs' dms and ask him out on prom dates
+***
+
+# Linking Revelation 🔗 
+## v.0.2.0 (Some time ago)
+* Updated Srs bot avatar to iconic red
+* Srs bot is now on discord development portal!
+* Srs bot finally has an access key!
+***
+
+# Basic Code Update ⭐️ 
+## v.0.1.0  (Some time ago)
+* Downloaded node.js
+* Downloaded discord.js
+* Created the file of Srs Bot
