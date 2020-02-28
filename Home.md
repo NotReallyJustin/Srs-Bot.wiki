@@ -1,0 +1,29 @@
+# Srs Bot help page!
+![](https://i.insider.com/54d4f90edd0895ed248b45fc?width=1100&format=jpeg&auto=webp)
+
+***
+This happens to be my first time fumbling with text based code and node.js, so just contact me if there is a bug
+
+# **_Beep Boop Boop Beep_**
+* Srs bot is a discord bot
+* Light theme best theme
+* Utilizes node.js and discord.js
+* This Srs bot command list is not finite and is updating along with more easter eggs to come
+
+***
+
+# **_Bot Commands_**
+Bot prefix is `srs`. All code will assume you typed in the prefix
+## Text Display Commands
+`help` - Shows Srs help bar
+'description' - The mission of Srs bot... and probably the only reason Justin started doing .js
+'updatelist' - Shows the most recent update to Srs bot
+`rob` - Steal money from a broke college student
+`invite` - Generate _invite_ link for Srs bot to your server
+'joke' - Tell Srs a joke
+'sleep' - Shuts down Srs bot for the night
+'hi' - Greet the bot- HAVE SOME MANNERS YOU DONKEY
+'hire' - Provide an internship opportunity for the virtual human
+'ping' - Tells you your ping number
+'profile' - Displays your _profile_ in .txt
+'feed' - Under an egalitarian framework, you decide to save the world from hunger
