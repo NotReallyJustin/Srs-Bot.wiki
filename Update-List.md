@@ -3,6 +3,10 @@
 ***
 
 # Interweb Connectivity Integration? 📶 
+## v.0.4.1 (2/28/20)
+* Minor bug fixes
+* Abstracted some horribly complicated code
+* And other quality of life changes so I know what I am doing!
 ## v.0.4.0 (2/27/20)
 * Justin stops becoming a brainlet and actually googles how to upload github code!?
 * Srs bot on github - and this wiki page looks new
