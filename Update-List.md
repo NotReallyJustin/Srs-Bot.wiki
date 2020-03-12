@@ -3,6 +3,10 @@
 ***
 
 # Interweb Connectivity Integration? 📶 
+## v.0.4.2 (3/11/20)
+* Successfully converted all code into Justin-literate language!
+* Roll command finally works
+* Begins to finally do what Srs bot is meant for
 ## v.0.4.1 (2/28/20)
 * Minor bug fixes
 * Abstracted some horribly complicated code
