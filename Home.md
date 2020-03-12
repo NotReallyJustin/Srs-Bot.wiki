@@ -27,3 +27,4 @@ Bot prefix is `srs`. All code will assume you typed in the prefix
 `ping` - Tells you your ping number<br>
 `profile` - Displays your _profile_ in .txt<br>
 `feed` - Under an egalitarian framework, you decide to save the world from hunger<br>
+`philip` - A thing for a chad
