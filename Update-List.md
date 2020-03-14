@@ -2,7 +2,7 @@
 ![](https://i0.wp.com/cdn-prod.medicalnewstoday.com/content/images/articles/321/321674/man-asleep-at-desk-in-front-of-laptop-and-coffee-cup.jpg?w=1155&h=1541)
 ***
 
-#Weather Update! 🌧 
+# Weather Update! 🌧 
 ## v.1.0.0 (3/14/20)
 * Srs took an aerospace class and learned how to report the weather!
 * Bot officially released because the original reason I made srs bot was so I know the weather
