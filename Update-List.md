@@ -2,6 +2,14 @@
 ![](https://i0.wp.com/cdn-prod.medicalnewstoday.com/content/images/articles/321/321674/man-asleep-at-desk-in-front-of-laptop-and-coffee-cup.jpg?w=1155&h=1541)
 ***
 
+#Weather Update! 🌧 
+## v.1.0.0 (3/14/20)
+* Srs took an aerospace class and learned how to report the weather!
+* Bot officially released because the original reason I made srs bot was so I know the weather
+* Srs Wardrobe Control TM
+* Justin spends 2 days finding out he has to use `JSON.parse()` to resolve a promise while meming himself in #technology
+***
+
 # Interweb Connectivity Integration? 📶 
 ## v.0.4.2 (3/11/20)
 * Successfully converted all code into Justin-literate language!
