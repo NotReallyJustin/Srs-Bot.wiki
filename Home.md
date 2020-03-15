@@ -7,7 +7,7 @@ This happens to be my first time fumbling with text based code and node.js, so j
 # **_Beep Boop Boop Beep_**
 * Srs bot is a discord bot
 * Light theme best theme
-* Utilizes node.js and discord.js
+* Utilizes node.js, weather-js ,and discord.js
 * This Srs bot command list is not finite and is updating along with more easter eggs to come
 
 ***
