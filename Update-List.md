@@ -5,6 +5,7 @@
 ## v.1.1.0 (3/17/20)
 * Srs bot's prayers were heard- and now he is online 24/7 with the help of a cat
 * OAUTH2 link works: Srs bot can be invited to any server now
+* Srs profile color now matches Srs Bot
 * Hired this guy to clean up the code and add modularity
 ![](https://vignette.wikia.nocookie.net/b__/images/8/8a/030-EngineerMonkey.png/revision/latest?cb=20190921173641&path-prefix=bloons)
 ***
