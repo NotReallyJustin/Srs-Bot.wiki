@@ -1,7 +1,7 @@
 # Srs Bot Update Changelog 🎉 
 ![](https://i0.wp.com/cdn-prod.medicalnewstoday.com/content/images/articles/321/321674/man-asleep-at-desk-in-front-of-laptop-and-coffee-cup.jpg?w=1155&h=1541)
 ***
-#Software Modularity ☁️ 📱 
+# Software Modularity ☁️ 📱 
 ## v.1.1.0 (3/17/20)
 * Srs bot's prayers were heard- and now he is online 24/7 with the help of a cat
 * OAUTH2 link works: Srs bot can be invited to any server now
