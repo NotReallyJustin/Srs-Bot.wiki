@@ -15,6 +15,7 @@ This happens to be my first time fumbling with text based code and node.js, so j
 # **_Bot Commands_**
 Bot prefix is `srs`. All code will assume you typed in the prefix
 ## Text Display Commands
+`commands` - Displays this wiki help page
 `help` - Shows Srs help bar <br>
 `description` - The mission of Srs bot... and probably the only reason Justin started doing .js <br>
 `updatelist` - Shows the most recent update to Srs bot <br>
@@ -28,4 +29,6 @@ Bot prefix is `srs`. All code will assume you typed in the prefix
 `profile` - Displays your _profile_ in .txt<br>
 `feed` - Under an egalitarian framework, you decide to save the world from hunger<br>
 `philip` - A thing for a chad<br>
-`weather` - Srs tells you the temperature and what to wear
+`weather` - Srs tells you the temperature and what to wear<br>
+`advice` - Srs tells you if something is a good idea or not<br>
+`rate` - Rates whatever you tell it to
