@@ -1,6 +1,16 @@
 # Srs Bot Update Changelog 🎉 
 ![](https://i0.wp.com/cdn-prod.medicalnewstoday.com/content/images/articles/321/321674/man-asleep-at-desk-in-front-of-laptop-and-coffee-cup.jpg?w=1155&h=1541)
 ***
+# Party Fest! 🎈 
+## v.1.2.0 (3/19/20)
+* Added fun commands so we don't get bored during quarantine
+* Srs gives you advice 
+* Srs rates the latest instagram trends
+* Added `srs commands` for those that don't know how to use
+* Dank Memer support now works
+* Moving on to a pretty big update
+***
+
 # Software Modularity ☁️ 📱 
 ## v.1.1.0 (3/17/20)
 * Srs bot's prayers were heard- and now he is online 24/7 with the help of a cat
