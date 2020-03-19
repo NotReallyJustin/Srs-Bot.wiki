@@ -8,6 +8,7 @@
 * Srs rates the latest instagram trends
 * Added `srs commands` for those that don't know how to use
 * Dank Memer support now works
+* Resolved a brainlet prefix bug
 * Moving on to a pretty big update
 ***
 
