@@ -2,6 +2,11 @@
 ![](https://i0.wp.com/cdn-prod.medicalnewstoday.com/content/images/articles/321/321674/man-asleep-at-desk-in-front-of-laptop-and-coffee-cup.jpg?w=1155&h=1541)
 ***
 # Party Fest! 🎈 
+## v.1.2.1 (3/28/20)
+* Fixed bug where Srs goes to the dark side
+* Fixed bug where Srs memes on light mode
+* Taught Srs how to respond to bad yes no questions
+
 ## v.1.2.0 (3/19/20)
 * Added fun commands so we don't get bored during quarantine
 * Srs gives you advice 
