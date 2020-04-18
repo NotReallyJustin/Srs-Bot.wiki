@@ -32,5 +32,5 @@ Bot prefix is `srs`. All code will assume you typed in the prefix
 `weather` - Srs tells you the temperature and what to wear<br>
 `advice` - Srs tells you if something is a good idea or not<br>
 `rate` - Rates whatever you tell it to <br>
-`dm` - Literally dms secretly
+`dm` - Literally dms secretly <br>
 `ban` - Swing that ban hammer
