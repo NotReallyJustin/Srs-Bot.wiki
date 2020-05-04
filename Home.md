@@ -34,3 +34,4 @@ Bot prefix is `srs`. All code will assume you typed in the prefix
 `rate` - Rates whatever you tell it to <br>
 `dm` - Literally dms secretly <br>
 `ban` - Swing that ban hammer
+`warn` - Srs Warns some kid
