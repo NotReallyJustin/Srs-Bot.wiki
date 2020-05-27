@@ -15,7 +15,7 @@ This happens to be my first time fumbling with text based code and node.js, so j
 # **_Bot Commands_**
 Bot prefix is `srs`. All code will assume you typed in the prefix
 ## Text Display Commands
-`commands` - Displays this wiki help page
+`commands` - Displays this wiki help page <br>
 `help` - Shows Srs help bar <br>
 `description` - The mission of Srs bot... and probably the only reason Justin started doing .js <br>
 `updatelist` - Shows the most recent update to Srs bot <br>
@@ -33,5 +33,5 @@ Bot prefix is `srs`. All code will assume you typed in the prefix
 `advice` - Srs tells you if something is a good idea or not<br>
 `rate` - Rates whatever you tell it to <br>
 `dm` - Literally dms secretly <br>
-`ban` - Swing that ban hammer
+`ban` - Swing that ban hammer <br>
 `warn` - Srs Warns some kid
