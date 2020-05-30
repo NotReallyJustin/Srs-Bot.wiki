@@ -50,5 +50,5 @@ Syntax: `srs warn <userID> <reason>`
 Toggle srs slowmode: something that automates the slowmode process and uses the amount of sent messages to check whether there should be slowmode, and implement it <br>
 **Please do not use this yet pls it is not ready to support more than 1 channel literally unless you want chat spam and infinite slowmode which will make your discord server revolt with potato farmers. Moral is don't use this yet**
 ### Mention
-Mentions a certain group en masse, provided you are on the right server and have the right qualifications
+Mentions a certain group en masse, provided you are on the right server and have the right qualifications <br>
 Syntax: `srs mention <groupName>`
