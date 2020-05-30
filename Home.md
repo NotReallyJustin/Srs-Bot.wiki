@@ -30,8 +30,25 @@ Bot prefix is `srs`. All code will assume you typed in the prefix
 `feed` - Under an egalitarian framework, you decide to save the world from hunger<br>
 `philip` - A thing for a chad<br>
 `weather` - Srs tells you the temperature and what to wear<br>
-`advice` - Srs tells you if something is a good idea or not<br>
-`rate` - Rates whatever you tell it to <br>
-`dm` - Literally dms secretly <br>
-`ban` - Swing that ban hammer <br>
-`warn` - Srs Warns some kid
+## More advanced commands
+### Advice
+Gives you advice. <br>
+Syntax: `srs advice <some yes no advice> `
+### Rate
+Rates whatever you tell it to <br>
+Syntax: `srs rate <string>`
+### Direct Message
+Sends someone a dm without having to deal with physical confrontation and replies<br>
+Syntax: `srs dm <userID> <message>`
+### Ban
+Swing that ban hammer! <br>
+Syntax: `srs ban <userID> <reason>`
+### Warn
+Warns a user via dms <br>
+Syntax: `srs warn <userID> <reason>`
+### Slowmode
+Toggle srs slowmode: something that automates the slowmode process and uses the amount of sent messages to check whether there should be slowmode, and implement it <br>
+**Please do not use this yet pls it is not ready to support more than 1 channel literally unless you want chat spam and infinite slowmode which will make your discord server revolt with potato farmers. Moral is don't use this yet**
+### Mention
+Mentions a certain group en masse, provided you are on the right server and have the right qualifications
+Syntax: `srs mention <groupName>`
