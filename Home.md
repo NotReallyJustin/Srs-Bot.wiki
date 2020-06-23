@@ -50,7 +50,7 @@ Syntax: `srs warn <userID> <reason>`
 Toggle srs smart slowmode, with a myriad of features: <br />
 * Detects the number of messages, and slowmodes when the chat starts spamming or when the chat becomes clustered
 * Turns off slowmode when the chat dies down
-* Customizable slowmode, with parameters all decided by the moderators 
+* Customizable slowmode, with parameters all decided by the moderators <br />
 Syntax: `srs slowmode <detection interval> <message threshold>`<br />
 Detection interval - Determines how often srs bot checks for the number of messages, and does smart slowmode <br />
 Message threshold - Determines how many messages can be sent in an alloted timeframe before slowmode is turned on
