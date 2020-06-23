@@ -47,8 +47,13 @@ Syntax: `srs ban <userID> <reason>`
 Warns a user via dms <br>
 Syntax: `srs warn <userID> <reason>`
 ### Slowmode
-Toggle srs slowmode: something that automates the slowmode process and uses the amount of sent messages to check whether there should be slowmode, and implement it <br>
-**Please do not use this yet pls it is not ready to support more than 1 channel literally unless you want chat spam and infinite slowmode which will make your discord server revolt with potato farmers. Moral is don't use this yet**
+Toggle srs smart slowmode, with a myriad of features: <br />
+* Detects the number of messages, and slowmodes when the chat starts spamming or when the chat becomes clustered
+* Turns off slowmode when the chat dies down
+* Customizable slowmode, with parameters all decided by the moderators 
+Syntax: `srs slowmode <detection interval> <message threshold>`<br />
+Detection interval - Determines how often srs bot checks for the number of messages, and does smart slowmode
+Message threshold - Determines how many messages can be sent in an alloted timeframe before slowmode is turned on
 ### Mention
 Mentions a certain group en masse, provided you are on the right server and have the right qualifications <br>
 Syntax: `srs mention <groupName>`
