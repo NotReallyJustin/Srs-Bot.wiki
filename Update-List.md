@@ -1,6 +1,14 @@
 # Srs Bot Update Changelog 🎉 
 ![](https://i0.wp.com/cdn-prod.medicalnewstoday.com/content/images/articles/321/321674/man-asleep-at-desk-in-front-of-laptop-and-coffee-cup.jpg?w=1155&h=1541)
 ***
+# Moderation Update 👮‍♂️ 
+## v.1.3.1 (6/23/20)
+* Added ability for users to send private dms through srs bot
+* Moderators gain the ability to warn through srs bot
+* Moderators can swing the ban hammer
+* Moderators can turn on srs smart slowmode detection (srs bot uses the number of messages in an allotted timeframe to determine if slowmode needs to be enabled)
+* Added ability for people with the right qualifications to do a group mention
+***
 # Party Fest! 🎈 
 ## v.1.2.2 (5/26/20)
 * Polished srs bot code, about to launch a phat big update
