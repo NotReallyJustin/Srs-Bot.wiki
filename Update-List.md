@@ -8,6 +8,7 @@
 * Moderators can swing the ban hammer
 * Moderators can turn on srs smart slowmode detection (srs bot uses the number of messages in an allotted timeframe to determine if slowmode needs to be enabled)
 * Added ability for people with the right qualifications to do a group mention
+* `srs weather` now tells you the rainfall and rainfall suggestions
 ***
 # Party Fest! 🎈 
 ## v.1.2.2 (5/26/20)
