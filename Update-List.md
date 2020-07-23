@@ -1,10 +1,11 @@
 # Srs Bot Update Changelog 🎉 
 ![](https://i0.wp.com/cdn-prod.medicalnewstoday.com/content/images/articles/321/321674/man-asleep-at-desk-in-front-of-laptop-and-coffee-cup.jpg?w=1155&h=1541)
 ***
+
+# Moderation Update 👮‍♂️ 
 ## v.1.3.2 (7/23/20)
 * Yet another code cleanup lmao
 ***
-# Moderation Update 👮‍♂️ 
 ## v.1.3.1 (6/23/20)
 * Added ability for users to send private dms through srs bot
 * Moderators gain the ability to warn through srs bot
