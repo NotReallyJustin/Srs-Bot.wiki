@@ -29,23 +29,22 @@ Bot prefix is `srs`. All code will assume you typed in the prefix
 `profile` - Displays your _profile_ in .txt<br>
 `feed` - Under an egalitarian framework, you decide to save the world from hunger<br>
 `philip` - A thing for a chad<br>
-`weather` - Srs tells you the temperature and what to wear<br>
 ## More advanced commands
 ### Advice
 Gives you advice. <br>
 Syntax: `srs advice <some yes no advice> `
-### Rate
-Rates whatever you tell it to <br>
-Syntax: `srs rate <string>`
-### Direct Message
-Sends someone a dm without having to deal with physical confrontation and replies<br>
-Syntax: `srs dm <userID> <message>`
 ### Ban
 Swing that ban hammer! <br>
 Syntax: `srs ban <userID> <reason>`
-### Warn
-Warns a user via dms <br>
-Syntax: `srs warn <userID> <reason>`
+### Direct Message
+Sends someone a dm without having to deal with physical confrontation and replies<br>
+Syntax: `srs dm <userID> <message>`
+### Mention
+Mentions a certain group en masse, provided you are on the right server and have the right qualifications <br>
+Syntax: `srs mention <groupName>`
+### Rate
+Rates whatever you tell it to <br>
+Syntax: `srs rate <string>`
 ### Slowmode
 Toggle srs smart slowmode, with a myriad of features: <br />
 * Detects the number of messages, and slowmodes when the chat starts spamming or when the chat becomes clustered
@@ -54,6 +53,10 @@ Toggle srs smart slowmode, with a myriad of features: <br />
 Syntax: `srs slowmode <detection interval> <message threshold>`<br />
 Detection interval - Determines how often srs bot checks for the number of messages, and does smart slowmode <br />
 Message threshold - Determines how many messages can be sent in an alloted timeframe before slowmode is turned on
-### Mention
-Mentions a certain group en masse, provided you are on the right server and have the right qualifications <br>
-Syntax: `srs mention <groupName>`
+### Warn
+Warns a user via dms <br>
+Syntax: `srs warn <userID> <reason>`
+### Weather
+Srs tells you the weather and what to wear <br>
+The keyword advanced is optional <br>
+Syntax: `srs weather [advanced]`
