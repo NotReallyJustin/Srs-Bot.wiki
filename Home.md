@@ -59,3 +59,7 @@ Syntax: `srs warn <userID> <reason>`
 Srs tells you the weather and what to wear <br>
 The keyword advanced is optional <br>
 Syntax: `srs weather [advanced]`
+### uwu
+Annoy the heck out of Ditto and othew discowd fowks with thwis extension of Tech Bwot's 4/1 featuwe <br />
+Awswo you can shove wowds dwown Sws's thwoat now <br />
+Syntax: `srs uwu <uwu message>`
