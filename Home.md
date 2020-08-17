@@ -2,7 +2,6 @@
 ![](https://i.insider.com/54d4f90edd0895ed248b45fc?width=1100&format=jpeg&auto=webp)
 
 ***
-This happens to be my first time fumbling with text based code and node.js, so just contact me if there is a bug
 
 # **_Beep Boop Boop Beep_**
 * Srs bot is a discord bot
