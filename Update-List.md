@@ -6,6 +6,7 @@
 ## v.1.3.3 (7/21/20)
 * Added srs weather advanced to report the latest weather updates instead of a general overview
 * Added windspeeds
+* uwu
 
 ## v.1.3.2 (7/23/20)
 * Yet another code cleanup lmao
