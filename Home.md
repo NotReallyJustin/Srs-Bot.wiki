@@ -6,7 +6,6 @@
 # **_Beep Boop Boop Beep_**
 * Srs bot is a discord bot
 * Light theme best theme
-* Utilizes node.js, weather-js ,and discord.js
 * This Srs bot command list is not finite and is updating along with more easter eggs to come
 
 ***
@@ -52,6 +51,10 @@ Toggle srs smart slowmode, with a myriad of features: <br />
 Syntax: `srs slowmode <detection interval> <message threshold>`<br />
 Detection interval - Determines how often srs bot checks for the number of messages, and does smart slowmode <br />
 Message threshold - Determines how many messages can be sent in an alloted timeframe before slowmode is turned on
+### Tasks
+Access the task database menu
+### Translate
+Translate something to some language
 ### Warn
 Warns a user via dms <br>
 Syntax: `srs warn <userID> <reason>`
