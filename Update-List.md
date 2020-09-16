@@ -2,6 +2,16 @@
 ![](https://i0.wp.com/cdn-prod.medicalnewstoday.com/content/images/articles/321/321674/man-asleep-at-desk-in-front-of-laptop-and-coffee-cup.jpg?w=1155&h=1541)
 ***
 
+# Utility Update 🛠️ 
+## v.1.4.0 (9/16/20)
+* Added srs translate
+* Added Srs Tasks Reminder feature
+* You can now use Srs Bot to jot down your daily plans, homeworks, tasks, agendas and access it from any server
+* Integrated Srs with cloud databases
+* Removed deprecated code
+* srs bot wants to vomit after Arjun
+
+***
 # Moderation Update 👮‍♂️ 
 ## v.1.3.3 (7/21/20)
 * Added srs weather advanced to report the latest weather updates instead of a general overview
