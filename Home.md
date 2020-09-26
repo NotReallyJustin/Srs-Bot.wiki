@@ -52,7 +52,13 @@ Syntax: `srs slowmode <detection interval> <message threshold>`<br />
 Detection interval - Determines how often srs bot checks for the number of messages, and does smart slowmode <br />
 Message threshold - Determines how many messages can be sent in an alloted timeframe before slowmode is turned on
 ### Tasks
-Access the task database menu
+Access the task database menu <br />
+Syntax: `srs tasks <option>` <br />
+Leaving <option> blank will autofill the parameter as "view". Or, you can replace <option> will the following: <br />
+view - Look at tasks <br />
+add - Add tasks <br />
+delete - Delete tasks using their position number <br />
+yeet - Gets rid of all your tasks
 ### Translate
 Translate something to some language
 ### Warn
