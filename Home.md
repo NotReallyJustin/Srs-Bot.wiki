@@ -27,6 +27,7 @@ Bot prefix is `srs`. All code will assume you typed in the prefix
 `profile` - Displays your _profile_ in .txt<br>
 `feed` - Under an egalitarian framework, you decide to save the world from hunger<br>
 `philip` - An inside joke with some folks lmao<br>
+`coinflip` - Heads or Tails? <br />
 ## More advanced commands
 ### Advice
 Gives you advice. <br>
@@ -34,6 +35,9 @@ Syntax: `srs advice <some yes no advice> `
 ### Ban
 Swing that ban hammer! <br>
 Syntax: `srs ban <userID> <reason>`
+### Christmas
+Starts the Christmas countdown <br />
+Syntax: `srs christmas`
 ### Direct Message
 Sends someone a dm without having to deal with physical confrontation and replies<br>
 Syntax: `srs dm <userID> <message>`
