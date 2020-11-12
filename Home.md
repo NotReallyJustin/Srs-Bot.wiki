@@ -63,8 +63,13 @@ view - Look at tasks <br />
 add - Add tasks <br />
 delete - Delete tasks using their position number <br />
 yeet - Gets rid of all your tasks
+### Toggle
+Toggles whether srs bot should respond to easter eggs or nah in the channel
 ### Translate
-Translate something to some language
+Translate something to some language <br>
+Syntax: `srs translate <language code of input language> <language code of output language> <text>` <br />
+Use `srs translate help` for help with input language codes <br />
+You can use `srs translate <shortcut word> <text>` to get a fast translate if you know the shortcut words 
 ### Warn
 Warns a user via dms <br>
 Syntax: `srs warn <userID> <reason>`
