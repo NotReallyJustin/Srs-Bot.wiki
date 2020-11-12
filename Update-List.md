@@ -3,6 +3,16 @@
 ***
 
 # Utility Update 🛠️ 
+## v.1.4.1 (11/12/20) - Wow it's been half a year since srs bot first came out
+* Revamped the whole code to functional programming paradigm (well... almost)
+* Code should be easier to read now
+* Added status codes to eliminate messy if else loop for certain user input error detection
+* Garfield said I should add some control spam 
+* Speaking of spam, spam tastes good
+* Instead of arjun, srs bot now just chases after maths
+* Added more triggerable easter eggs
+* The college alum decides the political party of Rena is getting out of control and decides to yeet people in the hall of shame
+
 ## v.1.4.0 (9/16/20)
 * Added srs translate
 * Added Srs Tasks Reminder feature
