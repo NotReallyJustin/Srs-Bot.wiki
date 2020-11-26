@@ -13,6 +13,7 @@
 # **_Bot Commands_**
 Bot prefix is `srs`. All code will assume you typed in the prefix
 ## Text Display Commands
+`aster` - Redirects you to aster<br />
 `commands` - Displays this wiki help page <br>
 `help` - Shows Srs help bar <br>
 `description` - The mission of Srs bot... and probably the only reason Justin started doing .js <br>
@@ -28,6 +29,7 @@ Bot prefix is `srs`. All code will assume you typed in the prefix
 `feed` - Under an egalitarian framework, you decide to save the world from hunger<br>
 `philip` - An inside joke with some folks lmao<br>
 `coinflip` - Heads or Tails? <br />
+`suggest` - Add a suggestion<br />
 ## More advanced commands
 ### Advice
 Gives you advice. <br>
@@ -81,3 +83,12 @@ Syntax: `srs weather [advanced]`
 Annoy the heck out of Ditto and othew discowd fowks with thwis extension of Tech Bwot's 4/1 featuwe <br />
 Awswo you can shove wowds dwown Sws's thwoat now <br />
 Syntax: `srs uwu <uwu message>`
+
+## Party Commands
+### Hotseat
+Basically reverse of `srs dm`, this allows you grant someone access to sending anonymous channel messages by shooting srs a dm <br />
+Syntax: `srs hotseat <action> <userID>` <br /> <br />
+Actions: <br />
+`add` - Grants a user permissions to send hotseat messages TO THE CHANNEL YOU'RE TYPING IN <br />
+`remove` - Revokes a user's permission to send hotseat messages TO THE CHANNEL YOU'RE TYPING IN <br />
+`destroy` - Revokes all user's permissions to send hotseat messages IN THE CHANNEL YOU'RE TYPING IN
