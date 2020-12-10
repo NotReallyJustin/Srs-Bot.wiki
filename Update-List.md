@@ -2,6 +2,16 @@
 ![](https://i0.wp.com/cdn-prod.medicalnewstoday.com/content/images/articles/321/321674/man-asleep-at-desk-in-front-of-laptop-and-coffee-cup.jpg?w=1155&h=1541)
 ***
 
+# Christmas Mini-Update 🎄 
+## v.1.5.0 (12/10/20)
+* Remember when I told you the code is cleaned up? Well I was using an advanced technique there called lying
+* Better formatting system for triggering srs easter eggs
+* Added srs events folder for all things holiday
+* Srs can send you a christmas image fetched straight from the reddit front page
+* Srs can send recipes and music
+* Srs communal playlist - suggest christmas music and watch it appear when someone wants music to listen to
+* Added anonymous hotseat feature - essentially a reverse dm command you can use to play anon hotseat games
+
 # Utility Update 🛠️ 
 ## v.1.4.1 (11/12/20) - Wow it's been half a year since srs bot first came out
 * Revamped the whole code to functional programming paradigm (well... almost)
