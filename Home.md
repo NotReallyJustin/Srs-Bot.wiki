@@ -92,3 +92,10 @@ Actions: <br />
 `add` - Grants a user permissions to send hotseat messages TO THE CHANNEL YOU'RE TYPING IN <br />
 `remove` - Revokes a user's permission to send hotseat messages TO THE CHANNEL YOU'RE TYPING IN <br />
 `destroy` - Revokes all user's permissions to send hotseat messages IN THE CHANNEL YOU'RE TYPING IN
+
+## Christmas
+### Srs Christmas
+The go to hub of all christmas stuff, `srs christmas <insert more args here>` to become festive
+* srs christmas music - Plays/Links a random christmas song
+* srs christmas recipes - Link you to some food
+* srs christmas image - Links you to a nice reddit Christmas image o.o
