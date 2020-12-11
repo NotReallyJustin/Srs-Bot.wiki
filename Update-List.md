@@ -1,5 +1,5 @@
 # Srs Bot Update Changelog 🎉 
-![](https://i0.wp.com/cdn-prod.medicalnewstoday.com/content/images/articles/321/321674/man-asleep-at-desk-in-front-of-laptop-and-coffee-cup.jpg?w=1155&h=1541)
+![](https://i.imgur.com/jyLdEMe.png)
 ***
 
 # Christmas Mini-Update 🎄 
