@@ -3,6 +3,11 @@
 ***
 
 # Christmas Mini-Update 🎄 
+## v.1.5.1 (12/23/20)
+* Added srs christmas playSong and srs christmas stopSong
+* Srs will now turn a vc into a christmas radio podcast channel XD
+* What do you call those old radio channels again?
+
 ## v.1.5.0 (12/10/20)
 * Remember when I told you the code is cleaned up? Well I was using an advanced technique there called lying
 * Better formatting system for triggering srs easter eggs
