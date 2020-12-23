@@ -97,5 +97,6 @@ Actions: <br />
 ### Srs Christmas
 The go to hub of all christmas stuff, `srs christmas <insert more args here>` to become festive
 * srs christmas music - Plays/Links a random christmas song
-* srs christmas recipes - Link you to some food
 * srs christmas image - Links you to a nice reddit Christmas image o.o
+* srs christmas playSong - Repeatedly plays a random christmas song!
+* srs christmas stopSong - Stops a christmas song in a vc and boots srs bot out of the vc
