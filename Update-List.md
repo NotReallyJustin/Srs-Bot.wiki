@@ -2,6 +2,9 @@
 ![](https://i.imgur.com/jyLdEMe.png)
 ***
 
+# 2021 Update 
+## v.1.6.0 In development
+
 # Christmas Mini-Update 🎄 
 ## v.1.5.1 (12/23/20)
 * Added srs christmas playSong and srs christmas stopSong
