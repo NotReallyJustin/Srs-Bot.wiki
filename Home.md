@@ -16,7 +16,7 @@ Bot prefix is `srs`. All code will assume you typed in the prefix
 `aster` - Redirects you to aster<br />
 `commands` - Displays this wiki help page <br>
 `help` - Provides help with a srs bot command! <br>
-`description` - The mission of Srs bot... and probably the only reason Justin started doing .js <br>
+`description` - The mission of Srs bot<br>
 `updatelist` - Shows the most recent update to Srs bot <br>
 `rob` - Steal money from a broke college student <br>
 `invite` - Generate _invite_ link for Srs bot to your server<br>
