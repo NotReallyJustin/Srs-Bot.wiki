@@ -24,7 +24,7 @@ Bot prefix is `srs`. All code will assume you typed in the prefix
 `sleep` - Shuts down Srs bot for the night<br>
 `hi` - Greet the bot- HAVE SOME MANNERS YOU DONKEY<br>
 `hire` - Provide an internship opportunity for the virtual human<br>
-`ping` - Tells you your ping number<br>
+`ping` - Pings someone! But anonbr>
 `profile` - Displays your _profile_ in .txt<br>
 `feed` - Under an egalitarian framework, you decide to save the world from hunger<br>
 `philip` - An inside joke with some folks lmao<br>
