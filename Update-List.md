@@ -13,6 +13,7 @@
 * Added database.js using collection data structure instead of arrays
 * Change srs bot pfp because srs' pfp changed too
 * Small quality of life changes to anon hotseat
+* Unchristmas'd the bot until December next year
 
 # Christmas Mini-Update 🎄 
 ## v.1.5.1 (12/23/20)
