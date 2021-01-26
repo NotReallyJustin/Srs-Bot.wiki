@@ -2,8 +2,16 @@
 ![](https://i.imgur.com/jyLdEMe.png)
 ***
 
-# 2021 Update 
-## v.1.6.0 In development
+# 2021 🎆 
+## v.1.6.0 (1/26/21)
+* Profile, help, and cat command have all been reworked (no longer text commands)
+* Translate command now works after I replaced the deprecated API :P
+* Rewrote srs bot to add command handlers
+* Friendship ended with pure.js. That whole file was a pain anyways lmao
+* Categorized command files
+* Reworked the database features so it looks efficient
+* Added database.js using collection data structure instead of arrays
+* Change srs bot pfp because srs' pfp changed too
 
 # Christmas Mini-Update 🎄 
 ## v.1.5.1 (12/23/20)
