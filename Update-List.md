@@ -16,8 +16,9 @@ Looks like it's anti-srs bot... Or Kitty Senapi.
 * Added helper files to automate some srs bot chores
 * Srs took a course in astrology, and now can tell you about when the sun rises and sets
 * Srs finally learns how to measure wind speed
+* Adding seperate input stream to recieve input from non-commands
+* Accidentally uploaded a password on github so the commit history is gone ;-;
 
-***
 # 2021 🎆 
 ## v.1.6.0 (1/26/21)
 * Profile, help, and cat command have all been reworked (no longer text commands)
@@ -65,7 +66,6 @@ Looks like it's anti-srs bot... Or Kitty Senapi.
 * Removed deprecated code
 * srs bot wants to vomit after Arjun
 
-***
 # Moderation Update 👮‍♂️ 
 ## v.1.3.3 (7/21/20)
 * Added srs weather advanced to report the latest weather updates instead of a general overview
@@ -74,7 +74,7 @@ Looks like it's anti-srs bot... Or Kitty Senapi.
 
 ## v.1.3.2 (7/23/20)
 * Yet another code cleanup lmao
-***
+
 ## v.1.3.1 (6/23/20)
 * Added ability for users to send private dms through srs bot
 * Moderators gain the ability to warn through srs bot
@@ -83,7 +83,7 @@ Looks like it's anti-srs bot... Or Kitty Senapi.
 * Added ability for people with the right qualifications to do a group mention
 * `srs weather` now tells you the rainfall and rainfall suggestions
 * Polished code even more (god damn how many times are you going to polish)
-***
+
 # Party Fest! 🎈 
 ## v.1.2.2 (5/26/20)
 * Polished srs bot code, about to launch a phat big update
@@ -101,7 +101,6 @@ Looks like it's anti-srs bot... Or Kitty Senapi.
 * Dank Memer support now works
 * Resolved a brainlet prefix bug
 * Moving on to a pretty big update
-***
 
 # Software Modularity ☁️ 📱 
 ## v.1.1.0 (3/17/20)
@@ -111,7 +110,6 @@ Looks like it's anti-srs bot... Or Kitty Senapi.
 * Created offshore bot.js files not in Justin Language for paranoid variable detectors
 * Hired this guy to clean up the code and add modularity
 ![](https://vignette.wikia.nocookie.net/b__/images/8/8a/030-EngineerMonkey.png/revision/latest?cb=20190921173641&path-prefix=bloons)
-***
 
 # Weather Update! 🌧 
 ## v.1.0.0 (3/14/20)
@@ -119,7 +117,6 @@ Looks like it's anti-srs bot... Or Kitty Senapi.
 * Bot officially released because the original reason I made srs bot was so I know the weather
 * Srs Wardrobe Control TM
 * Justin spends 2 days finding out he has to use `JSON.parse()` to resolve a promise while meming himself in #technology
-***
 
 # Interweb Connectivity Integration? 📶 
 ## v.0.4.2 (3/11/20)
@@ -135,7 +132,6 @@ Looks like it's anti-srs bot... Or Kitty Senapi.
 * Srs bot on github - and this wiki page looks new
 * Egg Pudding successfully fumbles with HTML
 * Enrolled Srs in the National Committee of Light - All light mode users around the world cheers as they sleep soundly, knowing Srs will make a mockery out of heathens 😄 
-***
 
 # Code Update 💻 
 ## v.0.3.0 (Some time in the Modern Era)
@@ -143,17 +139,16 @@ Looks like it's anti-srs bot... Or Kitty Senapi.
 * Added some lines of code to Srs bot
 * Added the yeet blocks and stuff, and Srs instant responses
 * Fixed a bug where people slide into Srs' dms and ask him out on prom dates
-***
 
 # Linking Revelation 🔗 
 ## v.0.2.0 (Some time ago)
 * Updated Srs bot avatar to iconic red
 * Srs bot is now on discord development portal!
 * Srs bot finally has an access key!
-***
 
 # Basic Code Update ⭐️ 
 ## v.0.1.0  (Some time ago)
 * Downloaded node.js
 * Downloaded discord.js
 * Created the file of Srs Bot
+* I honestly don't know what I did here
