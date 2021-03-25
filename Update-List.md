@@ -1,11 +1,11 @@
 # Srs Bot Update Changelog 🎉 
-![](https://i.imgur.com/jyLdEMe.png)
+![](https://i.imgur.com/wXvsJov.png)
 ***
 
 # Light Mode Update 💡 
 ## v.1.7.0 (3/24/21)
 It's been a year since srs enrolled in the light mode defense committee... but this time, a challenger appears. <br />
-Looks like it's anti-srs bot... Or Kitty Senapi.
+Looks like it's anti-srs bot... and a Cat.
 * Strenthened srs bot light mode roasts
 * Reworked the regEx for roasting people so not everything with LAS in it gets exposed
 * Revamped `srs rate` and `srs advice` with a completely different algorithm to stop substring exploiters
