@@ -3,6 +3,12 @@
 ***
 
 # Light Mode Update 💡 
+## v.1.7.1 (4/26/21)
+It's been a hectic month with the SAT, but we did something! <br />
+We worked out a partnership with anti-srs bot and Asheree to bring you... `srs jobs`
+* Added the job command, which allows you to browse through all the available jobs Asheree could find online. Note that these jobs are competitive and for high schoolers. The assumption is that you're from BTHS
+* Created a system to turn google sheets endpoints into usable instances of the Job class
+* Laid groundwork for filtering potential opportunities by name, deadline, field, etc.
 ## v.1.7.0 (3/24/21)
 It's been a year since srs enrolled in the light mode defense committee... but this time, a challenger appears. <br />
 Looks like it's anti-srs bot... and a Cat.
