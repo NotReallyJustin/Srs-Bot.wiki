@@ -48,6 +48,11 @@ Syntax: `srs dm <userID> <message>`
 Do the job of a missionary and convert some people. <br>
 The power of christ compells all who uses Dark Mode. <br>
 Syntax: `srs flashbang`
+### Foodporn
+NOT TO BE CONFUSED WITH `SRS PORN` - NO KACPISS, THIS DOES NOT EXIST. <br>
+This command fetches some yummy food from the internet and displays them in an embed. <br>
+Don't use this if you're hungry. <br>
+Syntax: `srs foodporn`
 ### Jobs
 Help high school internships are impossible to get. <br>
 This command will create a browsable modal to Asheree's volunteer and intern opportunity spreadsheet. <br>
@@ -59,6 +64,11 @@ Syntax: `srs mention <groupName>`
 ### Rate
 Rates whatever you tell it to <br>
 Syntax: `srs rate <string>`
+### Seal
+Fetches a really cute seal uwu <br>
+Everyone display cat pictures because they look pretty, but seals deserve appreciation too! o.o <br>
+Get your local cute seal pics today! <br >
+Syntax: `srs seal`
 ### SolarCycle
 Detects several things relating to astronomy:
 * Official sunrise and sunset
