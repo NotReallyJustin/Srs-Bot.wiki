@@ -15,6 +15,7 @@ Bot prefix is `srs`. All code will assume you typed in the prefix
 ## Text Display Commands
 `aster` - Redirects you to aster<br />
 `commands` - Displays this wiki help page <br>
+`cat` - Meow
 `help` - Provides help with a srs bot command! <br>
 `description` - The mission of Srs bot<br>
 `updatelist` - Shows the most recent update to Srs bot <br>
@@ -43,6 +44,10 @@ Syntax: `srs christmas`
 ### Direct Message
 Sends someone a dm without having to deal with physical confrontation and replies<br>
 Syntax: `srs dm <userID> <message>`
+### Flashbang
+Do the job of a missionary and convert some people. <br>
+The power of christ compells all who uses Dark Mode. <br>
+Syntax: `srs flashbang`
 ### Jobs
 Help high school internships are impossible to get. <br>
 This command will create a browsable modal to Asheree's volunteer and intern opportunity spreadsheet. <br>
