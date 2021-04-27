@@ -43,12 +43,25 @@ Syntax: `srs christmas`
 ### Direct Message
 Sends someone a dm without having to deal with physical confrontation and replies<br>
 Syntax: `srs dm <userID> <message>`
+### Jobs
+Help high school internships are impossible to get. <br>
+This command will create a browsable modal to Asheree's volunteer and intern opportunity spreadsheet. <br>
+In the future, this feature will be able to filter search results via name, date, field of work, etc. The implementations for filtering are all ready. <br>
+Syntax: `srs jobs`
 ### Mention
 Mentions a certain group en masse, provided you are on the right server and have the right qualifications <br>
 Syntax: `srs mention <groupName>`
 ### Rate
 Rates whatever you tell it to <br>
 Syntax: `srs rate <string>`
+### SolarCycle
+Detects several things relating to astronomy:
+* Official sunrise and sunset
+* Nautical Twilight Times
+* Nautical Afternoon Times
+* Time Zone based time adjustments
+Syntax: `srs solarCycle [INTL TimeZone]` <br>
+The solarCycle timezone uses INTL conventions. If none is provided, it will default to NY, NY
 ### Slowmode
 Toggle srs smart slowmode, with a myriad of features: <br />
 * Detects the number of messages, and slowmodes when the chat starts spamming or when the chat becomes clustered
@@ -85,6 +98,17 @@ Awswo you can shove wowds dwown Sws's thwoat now <br />
 Syntax: `srs uwu <uwu message>`
 
 ## Party Commands
+### Combat
+Light Mode vs Dark Mode combat! The rules are self explanatory. Please don't let dark mode win.<br>
+Syntax: `srs combat <arg>` <br>
+* srs combat start
+* srs combat end
+* srs combat help - Displays the help overlay
+* srs combat dark - Become a heathen
+### Hangman
+This command uses a utility node.js file to fetch BTHS messages from the Hall of Fame or the Hall of Shame in order to make a hangman with them! <br>
+You get 3 tries, and this autodetects repeats and is case insensitive. <br>
+Syntax: `srs hangman <start | end>`
 ### Hotseat
 Basically reverse of `srs dm`, this allows you grant someone access to sending anonymous channel messages by shooting srs a dm <br />
 Syntax: `srs hotseat <action> <userID>` <br /> <br />
