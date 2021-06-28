@@ -2,6 +2,20 @@
 ![](https://i.imgur.com/wXvsJov.png)
 ***
 
+# Summer + Job Update 🏖️ 
+## v.1.8.0 (6/28/21)
+AP Exams are over! So now we can have some consistent updates o.o
+* `srs jobs` could be used to filter jobs in Asheree's thing!
+* Added some more algorithms in Helpy.js for custom searching in < O(n) time
+* Helpy.js now has some pretty cool features for comparing two items
+* Updated dependencies! Now your data (hopefully) wouldn't be open sourced on Github
+* `srs hangman` now displays guessed letters
+* Added 250+ new sentences to `srs hangman` for you to guess
+* srs bot gets a new fancy invite link makeover over on Discord Dev Portal
+* Fixed a sword of revealing light bug where it does like 0 damage
+* Added a brand new gamemode to `srs combat` 👀 Legends say you either die a hero... or live to be the villain
+
+
 # Light Mode Update 💡 
 ## v.1.7.1 (4/26/21)
 It's been a hectic month with the SAT, but we did something! <br />
