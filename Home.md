@@ -57,7 +57,14 @@ Syntax: `srs foodporn`
 Help high school internships are impossible to get. <br>
 This command will create a browsable modal to Asheree's volunteer and intern opportunity spreadsheet. <br>
 In the future, this feature will be able to filter search results via name, date, field of work, etc. The implementations for filtering are all ready. <br>
-Syntax: `srs jobs`
+Syntax: `srs jobs <filter option> <filter input query>`
+Filter options include:
+* Name
+* Deadline (provide in mm/dd/yyyy or mm/dd
+* Provider
+* Categories
+* Location
+* Description
 ### Mention
 Mentions a certain group en masse, provided you are on the right server and have the right qualifications <br>
 Syntax: `srs mention <groupName>`
