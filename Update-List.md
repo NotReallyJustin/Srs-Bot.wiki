@@ -2,6 +2,18 @@
 ![](https://i.imgur.com/wXvsJov.png)
 ***
 
+# Slash Commands! ⚡ 
+## v.1.9.0 (9/2/21)
+It took me like forever to add slash commands, but at last, here it is! (Thanks Discord and their F tier documentation)
+Updates might be a bit slow from now; Tech Bot needs some attention
+* Forget all the prefix nonsense, we have the power of the SLASH
+* Added customizable slowmode time limits
+* Added ban durations - srs bot automatically unbans players after a set duration
+* Revamped command syntax and UI so it's much cleaner now
+* Added some sentiment analysis defend light mode!
+* Updated code for `srs jobs`! It now works for the new google sheets API (they changed it in August)
+* Added a headpat command for you weebs
+
 # Summer + Job Update 🏖️ 
 ## v.1.8.0 (6/28/21)
 AP Exams are over! So now we can have some consistent updates o.o
