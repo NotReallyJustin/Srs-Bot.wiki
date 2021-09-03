@@ -31,6 +31,7 @@ Bot prefix is `srs`. All code will assume you typed in the prefix
 `philip` - An inside joke with some folks lmao<br>
 `coinflip` - Heads or Tails? <br />
 `suggest` - Add a suggestion<br />
+`headpat` - Gives you a headpat from reddit <br />
 ## More advanced commands
 ### Advice
 Gives you advice. <br>
