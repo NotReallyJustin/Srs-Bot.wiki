@@ -2,7 +2,11 @@
 ![](https://i.imgur.com/wXvsJov.png)
 ***
 
-# Slash Commands! ⚡ 
+# Slash Commands! ⚡
+## v.1.9.2 (9/24/21)
+* BTHS Discord Confessions are a tricky mess with ~piece of shit~ Carl Bot - so we added `srs writeStream`
+* Open sourced some more POS tagging code and basic chunking
+ 
 ## v1.9.1 (9/3/21)
 It's the two year anniversary of srs bot! 😢 <br />
 Time flies... this started Sophmore year and now I'm applying to colleges... <br /><br />
