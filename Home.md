@@ -7,6 +7,7 @@
 * Srs bot is a discord bot
 * Light theme best theme
 * This Srs bot command list is not finite and is updating along with more easter eggs to come
+* <b>DUE TO THE INTRODUCTION OF SLASH COMMANDS, ALL OF THIS IS ARCHIVED. SEE SLASH COMMAND INSTRUCTIONS IN DISCORD</b>
 
 ***
 
@@ -115,6 +116,9 @@ Syntax: `srs warn <userID> <reason>`
 Srs tells you the weather and what to wear <br>
 The keyword advanced is optional <br>
 Syntax: `srs weather [advanced]`
+### writeStream
+Creates a Node.js-like writeStream to a target channel. <br />
+Syntax: `srs writeStream <channelId> <start|stop>
 ### uwu
 Annoy the heck out of Ditto and othew discowd fowks with thwis extension of Tech Bwot's 4/1 featuwe <br />
 Awswo you can shove wowds dwown Sws's thwoat now <br />
