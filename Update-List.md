@@ -17,7 +17,7 @@ Time flies... this started Sophmore year and now I'm applying to colleges... <br
 * 2 year procile
 <img src="https://i.imgur.com/R1VnvYb.png" />
 * It's basically a meme now, but Yeet() was a thing until March 2020 <br />
-<img src="https://i.imgur.com/v8qBbNy.png" />
+<img src="https://i.imgur.com/v8qBbNy.png" /> <br />
 * $0 paid to Google Translate 
 * Spent 0 credits on Google Translate API
  
@@ -27,7 +27,7 @@ It took me like forever to add slash commands, but at last, here it is! <br />
 * Added customizable slowmode time limits
 * Added ban durations - srs bot automatically unbans players after a set duration
 * Revamped command syntax and UI so it's much cleaner now
-* Added some sentiment analysis defend light mode!
+* Added some sentiment analysis to defend light mode!
 * This is called the slash update for a reason - Raiden Shogun now makes her way into `srs combat`!
 * Updated code for `srs jobs`! It now works for the new google sheets API (they changed it in August)
 * Added a headpat command for you weebs
