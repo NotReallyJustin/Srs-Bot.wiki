@@ -2,6 +2,14 @@
 ![](https://i.imgur.com/wXvsJov.png)
 ***
 
+# Light Mode Update
+## v.1.10.1 (11/15/21)
+* Cat will no longer bully light mode and find new exploits
+* Added some POS tagging, pronoun anaphora, and other stuff out there to flag anti-light mode posts
+* Drastically expanded Srs Bot's dark mode attacking capabilities
+* `srs combat` tweaked to make light mode more powerful
+* Added timeout system for SLASH commands so your foodporn displays correctly
+
 # Slash Commands! ⚡
 ## v.1.9.2 (9/24/21)
 * BTHS Discord Confessions are a tricky mess with ~piece of shit~ Carl Bot - so we added `srs writeStream`
