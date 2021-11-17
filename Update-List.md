@@ -9,6 +9,7 @@
 * Drastically expanded Srs Bot's dark mode attacking capabilities
 * `srs combat` tweaked to make light mode more powerful
 * Added timeout system for SLASH commands so your foodporn displays correctly
+* Resolved some MongoDb Database issues
 
 # Slash Commands! ⚡
 ## v.1.9.2 (9/24/21)
