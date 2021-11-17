@@ -2,7 +2,7 @@
 ![](https://i.imgur.com/wXvsJov.png)
 ***
 
-# Light Mode Update 💡 
+# The More Confusing Light Mode Update 💡 
 ## v.1.10.1 (11/15/21)
 * Cat will no longer bully light mode and find new exploits
 * Added some POS tagging, pronoun anaphora, and other stuff out there to flag anti-light mode posts
