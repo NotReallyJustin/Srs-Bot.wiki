@@ -3,6 +3,13 @@
 ***
 
 # The More Confusing Light Mode Update 💡 
+## v.1.10.2 (12/20/21)
+* 🎄 MERRY CHRISTMAS!!!!!!!!! IT'S A 2021 CHRISTMAS!!!!!
+* 🎅 Revamped `srs christmas`! Now there's events again!
+* ❄️ Revamped Christmas Music feature! Slap it in an voice chat and turn it into a 24/7 Christmas music loop!
+* ⛄ Christmas posts from r/Christmas is back! Nostalgia ensues :(
+* 🎁 Christmas greetings are back, along with a few... easter eggs
+
 ## v.1.10.1 (11/15/21)
 * Cat will no longer bully light mode and find new exploits
 * Added some POS tagging, pronoun anaphora, and other stuff out there to flag anti-light mode posts
