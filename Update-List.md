@@ -16,6 +16,7 @@
 * `srs invite` actually generates an invite link now 🤯 
 * I gave in to the uwu cult so now the bot has a headpat command
 * Changed some of the srs bot roasts because they got kinda stale
+* A whole lot of permissions checking and authenticating got added! Now some normie freshman can't writestream into a staff channel where srs bot has no write perms
 * Alot of code optimizations (Steven says it's called refactoring but idk what that means) and organizing stuff. The Functions folder is a thing now
 
 # The More Confusing Light Mode Update 💡 
