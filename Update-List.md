@@ -1,6 +1,17 @@
 # Srs Bot Update Changelog 🎉 
 ![](https://i.imgur.com/wXvsJov.png)
 ***
+# Spotlight Update (Kinda)
+## v1.11.0 (8/12/22)
+* Updated Srs Bot to Discord.js v14 - so that means complete code overhaul
+* `srs hangman` now actually has a hangman
+* Minigames now have a built in stop button
+* `srs hotseat` got a complete rework! Now you can hotseat into another channel and cleaned up DM clutter
+* Added TechStat! Now you can laugh at our 95% attendance rate during a fucking blizzard
+* TechStat also calculates COVID stats (and COVID breakdown) across the entire DOE system in case Cliff doesn't update them anymore
+* Friendship ended with Carl Bot 🐢 `srs hallbind` is the new thing
+* You can now spotlight messages with hallbind, set multiple hallbinds with the same emote (they'll all get tracked and updated), dynamically adjust hallbind criterias for individual channels or the server as a whole, and set exclusion zones to get the bot to ignore emotes there outright
+* Hallbind now supports multiple emotes instead of being restricted to a specific one
 
 # The More Confusing Light Mode Update 💡 
 ## v.1.10.2 (12/20/21)
@@ -12,7 +23,7 @@
 
 ## v.1.10.1 (11/15/21)
 * Cat will no longer bully light mode and find new exploits
-* Added some POS tagging, pronoun anaphora, and other stuff out there to flag anti-light mode posts
+* Added some POS tagging, pronoun anaphora thingy (help idk what I'm doing), and other stuff out there to flag anti-light mode posts
 * Drastically expanded Srs Bot's dark mode attacking capabilities
 * `srs combat` tweaked to make light mode more powerful
 * Added timeout system for SLASH commands so your foodporn displays correctly
@@ -25,9 +36,8 @@
  
 ## v1.9.1 (9/3/21)
 It's the two year anniversary of srs bot! 😢 <br />
-Time flies... this started Sophmore year and now I'm applying to colleges... <br /><br />
 
-**Some Statistics!**<br />
+**Some Stats probs because Gabe has been snooping on the Tech Server!**<br />
 * 800+ Commits on Srs-Running Branch (the main branch that controls srs bot deploys)
 <img src="https://i.imgur.com/RRrltNh_d.webp?maxwidth=760&fidelity=grand" /> <br />
 * 2 year procile
