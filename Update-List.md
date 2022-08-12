@@ -183,7 +183,7 @@ Looks like it's anti-srs bot... and a Cat.
 * Resolved a brainlet prefix bug
 * Moving on to a pretty big update
 
-# Software Modularity ☁️ 📱 
+# Software Stuff Happened ☁️ 📱 
 ## v.1.1.0 (3/17/20)
 * Srs bot's prayers were heard- and now he is online 24/7 with the help of a cat
 * OAUTH2 link works: Srs bot can be invited to any server now
@@ -199,7 +199,7 @@ Looks like it's anti-srs bot... and a Cat.
 * Srs Wardrobe Control TM
 * Justin spends 2 days finding out he has to use `JSON.parse()` to resolve a promise while meming himself in #technology
 
-# Interweb Connectivity Integration? 📶 
+# Web Connectivity? 📶 
 ## v.0.4.2 (3/11/20)
 * Successfully converted all code into Justin-literate language!
 * Roll command finally works
@@ -221,7 +221,7 @@ Looks like it's anti-srs bot... and a Cat.
 * Added the yeet blocks and stuff, and Srs instant responses
 * Fixed a bug where people slide into Srs' dms and ask him out on prom dates
 
-# Linking Revelation 🔗 
+# Linking Stuff 🔗 
 ## v.0.2.0 (Some time ago)
 * Updated Srs bot avatar to iconic red
 * Srs bot is now on discord development portal!
