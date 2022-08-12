@@ -12,6 +12,11 @@
 * Friendship ended with Carl Bot 🐢 `srs hallbind` is the new thing
 * You can now spotlight messages with hallbind, set multiple hallbinds with the same emote (they'll all get tracked and updated), dynamically adjust hallbind criterias for individual channels or the server as a whole, and set exclusion zones to get the bot to ignore emotes there outright
 * Hallbind now supports multiple emotes instead of being restricted to a specific one
+* More ephemeral commands - now they don't have to know who ran `srs dm`
+* `srs invite` actually generates an invite link now 🤯 
+* I gave in to the uwu cult so now the bot has a headpat command
+* Changed some of the srs bot roasts because they got kinda stale
+* Alot of code optimizations (Steven says it's called refactoring but idk what that means) and organizing stuff. The Functions folder is a thing now
 
 # The More Confusing Light Mode Update 💡 
 ## v.1.10.2 (12/20/21)
