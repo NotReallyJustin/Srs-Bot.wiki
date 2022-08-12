@@ -3,7 +3,7 @@
 ***
 # Spotlight Update (Kinda)
 ## v1.11.0 (8/12/22)
-* Updated Srs Bot to Discord.js v14 - so that means complete code overhaul
+* Updated Srs Bot to Discord.js v14 (discord pls half the changes were unnecessary😭 )
 * `srs hangman` now actually has a hangman
 * Minigames now have a built in stop button
 * `srs hotseat` got a complete rework! Now you can hotseat into another channel and cleaned up DM clutter
